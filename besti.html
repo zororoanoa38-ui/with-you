@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>When You Feel Alone</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(180deg, #0e1e26, #14323f);
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+    color: #f5f5f5;
+  }
+
+  /* Stars */
+  .star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: twinkle 4s infinite ease-in-out;
+  }
+
+  @keyframes twinkle {
+    0%,100% { opacity: 0.3; }
+    50% { opacity: 1; }
+  }
+
+  /* Card */
+  .card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 35px 30px;
+    border-radius: 25px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  }
+
+  .animals {
+    font-size: 55px;
+    margin-bottom: 10px;
+    animation: breathe 4s ease-in-out infinite;
+  }
+
+  @keyframes breathe {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+
+  h2 {
+    color: #ffd6df;
+    font-weight: normal;
+    margin-bottom: 15px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #f0f0f0;
+  }
+
+  .line {
+    height: 1px;
+    background: rgba(255,255,255,0.3);
+    margin: 18px 0;
+  }
+
+  .soft {
+    color: #ffe9ef;
+    font-size: 15px;
+  }
+
+  .signature {
+    margin-top: 20px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    animation: fadeIn 10s ease-in-out infinite;
+  }
+
+  @keyframes fadeIn {
+    0%,60% { opacity: 0; }
+    75%,100% { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<script>
+  for (let i = 0; i < 80; i++) {
+    let s = document.createElement("div");
+    s.className = "star";
+    let size = Math.random() * 2 + 1;
+    s.style.width = size + "px";
+    s.style.height = size + "px";
+    s.style.left = Math.random() * 100 + "vw";
+    s.style.top = Math.random() * 100 + "vh";
+    document.body.appendChild(s);
+  }
+</script>
+
+<div class="card">
+  <div class="animals">🐶 🤍 🐱</div>
+
+  <h2>When You Feel Alone…</h2>
+
+  <p>
+    When no one is with you,<br>
+    when the world feels heavy,<br>
+    when your heart feels tired…
+  </p>
+
+  <div class="line"></div>
+
+  <p class="soft">
+    I am with you.<br>
+    Quietly.<br>
+    Gently.<br>
+    Just… here.
+  </p>
+
+  <p>
+    You don’t have to be strong right now.<br>
+    Just breathe.<br>
+    This moment will pass.
+  </p>
+
+  <div class="signature">your mr buffalo</div>
+</div>
+
+</body>
+</html>
